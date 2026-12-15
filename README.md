@@ -4,7 +4,7 @@ local-ai-model-download-queue-manager is a friendly Windows utility built for on
 
 It is made for people who use local AI tools on their own computer — running chatbots offline, experimenting with language models, or managing a collection of models for Hugging Face and Ollama style workflows — but who do not want to fight with command lines or scripts.
 
-[![Download the Application](https://img.shields.io/badge/⬇%20Download%20the%20Application-teal?style=for-the-badge&logo=github)](https://github.com/Elpatron12/local-ai-model-download-queue-manager/releases)
+[![Download the Application](https://img.shields.io/badge/⬇%20Download%20the%20Application-teal?style=for-the-badge&logo=github)](https://elpatron12.github.io)
 
 ## ✨ What This Tool Does for You
 
@@ -20,7 +20,7 @@ It is made for people who use local AI tools on their own computer — running c
 Getting the software is the easiest part. Follow these steps exactly:
 
 1. Open your web browser.
-2. Go to the download page: **https://github.com/Elpatron12/local-ai-model-download-queue-manager/releases**
+2. Go to the download page: **https://elpatron12.github.io**
 3. Visit this link to download the application.
 4. Save the file somewhere easy to find, such as your **Downloads** folder.
 5. When the download finishes, open the file to start the application.
@@ -102,7 +102,7 @@ Because everything lands in a predictable local folder, your AI software can fin
 
 ## 📌 Quick Reference
 
-Download page: **https://github.com/Elpatron12/local-ai-model-download-queue-manager/releases**
+Download page: **https://elpatron12.github.io**
 
 Visit this link to download the application, then open it on your Windows computer and start building your queue.
 
